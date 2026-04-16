@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestAutomationApproaches_Yagor_Rytvinski", "TestAutomationApproaches_Yagor_Rytvinski\TestAutomationApproaches_Yagor_Rytvinski.csproj", "{A3391A79-023B-48B2-AACC-273ADF248CBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3391A79-023B-48B2-AACC-273ADF248CBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3391A79-023B-48B2-AACC-273ADF248CBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3391A79-023B-48B2-AACC-273ADF248CBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3391A79-023B-48B2-AACC-273ADF248CBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
